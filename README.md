@@ -30,6 +30,7 @@ My objective is to strengthen my programming skills, develop practical projects,
 ## Repository Structure
 
 - `01_Python` – Python fundamentals and exercises
+- `02_R_Clinical_Programming` – R programming and clinical data projects
 - `02_SQL` – SQL queries and practice
 - `03_Statistics_ML` – Statistics and machine learning
 - `04_Healthcare_Analytics` – Healthcare data projects
@@ -44,3 +45,24 @@ A structured 40-day learning and project development journey.
 **Start Date:** November 2026
 
 **Focus:** Practical learning, coding, problem-solving and portfolio development.
+
+---
+
+## R Clinical Programming Projects
+
+### Project 1: ONC-201 Demographics Analysis
+
+**Objective:** Develop a clinical-style demographics analysis workflow using R, transforming raw clinical datasets into analysis-ready data and summary tables.
+
+**Key activities:**
+
+- Clinical data preparation and subject-level derivations.
+- Demographic variable derivations, including age, sex, race and ethnicity.
+- Analysis population and treatment assignment derivations.
+- Baseline height, weight and BMI calculations.
+- Continuous and categorical summary table generation.
+- Quality control checks and derivation documentation.
+
+**Tools:** R, dplyr, tidyverse, clinical data programming.
+
+[View Project Files](02_R_Clinical_Programming/02_Clinical_Data_Projects/Project_01_ONC201_Demographics/)
